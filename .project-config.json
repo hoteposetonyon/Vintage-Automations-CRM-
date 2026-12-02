@@ -1,0 +1,29 @@
+{
+  "build_command": "pnpm run build",
+  "capabilities": [
+    "server",
+    "db",
+    "user"
+  ],
+  "dev_command": "pnpm run dev",
+  "env_vars": {
+    "DATABASE_URL": "mysql://3dhUwQkqLbJakJD.9bbf9d15cb52:aow8ObG53em7lT9PfC9W@gateway03.us-east-1.prod.aws.tidbcloud.com:4000/6QyiBvbbQTmAMCCskkQ8jA?ssl={\"rejectUnauthorized\":true}",
+    "DRIZZLE_DATABASE_URL": "mysql://3dhUwQkqLbJakJD.9bbf9d15cb52:aow8ObG53em7lT9PfC9W@gateway03.us-east-1.prod.aws.tidbcloud.com:4000/6QyiBvbbQTmAMCCskkQ8jA?ssl={\"rejectUnauthorized\":true}",
+    "MANUS_WEBDEV_PROJECT_ID": "6QyiBvbbQTmAMCCskkQ8jA"
+  },
+  "experiments": [
+    "no_db_push"
+  ],
+  "git_remote": {
+    "repo_url": "https://7f0548f6b28a1758d9bf7be630d36cb4.artifacts.cloudflare.net/git/prod/6QyiBvbbQTmAMCCskkQ8jA.git",
+    "expiration": "2026-08-25T12:41:31.854Z",
+    "token": "[REDACTED]",
+    "backend": "GIT_BACKEND_ARTIFACTS"
+  },
+  "name": "vintage-automations-crm",
+  "path": "/home/ubuntu/vintage-automations-crm",
+  "port": 3000,
+  "secrets": "[REDACTED]",
+  "template_id": "app",
+  "test_command": "pnpm test"
+}
