@@ -2,18 +2,36 @@
 
 Expo SDK 54 / React Native web client with an Express + tRPC API and MySQL/Drizzle persistence.
 
-## Web build
+## Deployment architecture
 
-`corepack enable && pnpm install --frozen-lockfile && pnpm run build:web`
+- **Netlify:** static Expo web client, built into `web-dist/`.
+- **Node host:** Express/tRPC API and the automation worker, built into `dist/index.js`.
+- **Database:** MySQL-compatible database configured through the server-only `DATABASE_URL`.
 
-Expo web output is published from `dist/` by Netlify (`netlify.toml`). The Express/tRPC backend and automation worker still require a separate Node runtime and HTTPS API origin. Set `EXPO_PUBLIC_API_BASE_URL` to that backend origin in Netlify; never place server secrets in `EXPO_PUBLIC_*` variables.
+Netlify does not run the Express server or its 30-second automation worker. Deploy the Node API as a persistent service separately, then set `EXPO_PUBLIC_API_BASE_URL` in Netlify to its HTTPS origin. Set `CORS_ALLOWED_ORIGINS` on the API to the exact Netlify site origin(s), comma-separated. Never place server secrets in `EXPO_PUBLIC_*` variables.
 
-Use a newly rotated MySQL-compatible `DATABASE_URL`. Do not reuse credentials from the source archive: the archived PDF exposed a database credential. Add OAuth/provider secrets only after those providers have been registered and authorized.
+## Build and validation
 
-## Validate
+```sh
+corepack enable
+pnpm install --frozen-lockfile
+pnpm check
+pnpm test
+pnpm lint
+pnpm run build
+pnpm run build:web
+```
 
-`pnpm check`, `pnpm test`, `pnpm lint`, `pnpm run build:web`.
+The server build writes `dist/index.js`; the Expo web build writes `web-dist/`. These outputs are deliberately separate.
+
+## Security and operations
+
+- CORS uses an explicit origin allowlist. Configure `CORS_ALLOWED_ORIGINS` before production browser use.
+- Rotate all credentials exposed in the original source archive. Do not reuse them.
+- The automation worker currently uses a process-local lock. Until a database/Redis distributed lock is implemented, run exactly one API/worker instance. Horizontal scaling is not safe for the worker yet.
+- Configure provider OAuth credentials and webhook secrets only after registering the application with each provider.
+- Do not log authorization headers, cookies, access tokens, webhook secrets, or raw provider error bodies.
 
 ## Known reconstruction blocker
 
-The source handoff lists 10 PNG files under `assets/images/`, but their binary contents are absent from all six text exports and the PDF. Restore the originals from the originating project archive before attempting a complete build.
+The source handoff lists 10 PNG files under `assets/images/`, but their binary contents are absent from all six text exports and the PDF. Restore the originals from the originating project archive before considering the app production-ready.
