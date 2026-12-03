@@ -32,7 +32,7 @@ describe("connector OAuth handoff", () => {
       headers: { "Content-Type": "application/x-www-form-urlencoded" },
       body: new URLSearchParams({
         client_id: process.env.GOOGLE_OAUTH_CLIENT_ID!,
-        client_secret: process.env.GOOGLE_OAUTH_CLIENT_SECRET!
+        client_secret: process.env.GOOGLE_OAUTH_CLIENT_SECRET!,
         grant_type: "authorization_code",
         code: "credential-validation-probe",
         redirect_uri: "https://3000-ikxgg6vkhqw6crz98mqf1-418e6e26.us4.manus.computer/api/connectors/oauth/gmail/callback",

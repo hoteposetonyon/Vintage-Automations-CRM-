@@ -1119,9 +1119,9 @@ export async function beginCRMConnectorSetup(userId: number, catalogKey: string)
 
 const connectorOAuthEnvironment = () => ({
   googleClientId: ENV.googleOAuthClientId,
-  googleClientSecret: ENV.googleOAuthClientSecret
+  googleClientSecret: ENV.googleOAuthClientSecret,
   hubSpotClientId: ENV.hubSpotClientId,
-  hubSpotClientSecret: ENV.hubSpotClientSecret
+  hubSpotClientSecret: ENV.hubSpotClientSecret,
   redirectBaseUrl: ENV.connectorOAuthRedirectBaseUrl,
 });
 
