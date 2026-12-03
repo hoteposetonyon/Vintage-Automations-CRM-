@@ -1,0 +1,12 @@
+[build]
+  command = "corepack enable && pnpm install --frozen-lockfile && pnpm run build:web"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  PNPM_VERSION = "9.12.0"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
