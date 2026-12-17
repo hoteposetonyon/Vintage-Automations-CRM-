@@ -26,7 +26,7 @@ export default function OAuthCallback() {
         code: params.code,
         state: params.state,
         error: params.error,
-        sessionToken: sessionToken ? "present" : "missing",
+        sessionToken: params.sessionToken ? "present" : "missing",
         user: params.user ? "present" : "missing",
       });
       try {
@@ -182,7 +182,7 @@ export default function OAuthCallback() {
         });
         const result = await Api.exchangeOAuthCode(code, state);
         console.log("[OAuth] Exchange result:", {
-          hasSessionToken: !!sessionToken
+          hasSessionToken: !!result.sessionToken,
           hasUser: !!result.user,
         });
 
