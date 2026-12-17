@@ -1,0 +1,1 @@
+ALTER TABLE `crmSocialPosts` MODIFY COLUMN `status` enum('draft','pending_approval','approved','scheduled','queued_for_dispatch','publishing','published','failed','rejected') NOT NULL DEFAULT 'draft';

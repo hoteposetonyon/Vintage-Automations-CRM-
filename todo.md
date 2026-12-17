@@ -1,0 +1,112 @@
+# Project TODO
+
+- [x] Define the Vintage Automations CRM mobile design and domain model
+- [x] Build the command-center dashboard with CRM KPIs and overdue follow-up actions
+- [x] Build Pipeline, Contacts, Tasks, and Automations tabs
+- [x] Add locally interactive deal progression, reminder sending, task completion, and automation-run acknowledgement
+- [x] Create a unique Vintage Automations app icon and update app branding configuration
+- [x] Validate the mobile CRM behavior with automated tests and type checks
+- [x] Capture a first-release project checkpoint
+- [x] Design persistent CRM records for contacts, deals, tasks, activities, and follow-up approvals
+- [x] Add backend data access and database migration for CRM records
+- [x] Replace local CRM state with persistent query-backed records
+- [x] Add deal creation and editing screens with activity timelines
+- [x] Add an approval-first follow-up queue for Gmail and WhatsApp drafts
+- [x] Prepare authenticated Gmail and WhatsApp integration boundaries without exposing secrets in the client
+- [x] Keep provider delivery disabled until Google and Meta credentials are securely configured
+- [x] Provide mobile-browser setup guidance for Google and Meta account authorization
+- [ ] Recover the phone remote-control session before resuming Google OAuth setup
+- [x] Defer Gmail and WhatsApp credential completion until the user has computer access
+- [x] Add persistent contact creation and editing screens
+- [x] Add deal-stage conversion analytics with visible pipeline metrics
+- [x] Validate contact management and conversion analytics before the next checkpoint
+- [x] Validate persistent CRM workflows and capture an extended-release checkpoint
+- [x] Choose the always-on background execution model for deterministic schedules, retry processing, and webhook handling
+- [x] Add organization workspaces, member roles, invitation records, and organization-scoped authorization
+- [x] Add permission-aware audit logging for CRM and automation actions
+- [x] Add CSV contact import with column mapping, preview, validation, import batches, and bulk owner/tag assignment
+- [x] Add a dedicated Analytics tab with 7-day, 30-day, 90-day, and custom-period performance views
+- [x] Add time-aware deal funnel, win-rate trend, and activity-volume analytics queries
+- [x] Add contact activity-history search and interaction-type filters
+- [x] Replace local demo automations with persistent trigger-condition-action rule management
+- [x] Add automation run history, scheduled jobs, retry policy, dead-letter handling, and operator controls
+- [x] Add mobile-first automation audit, queue, and failed-job views
+- [x] Add multi-user collaboration screens for roles, invitations, and member visibility
+- [x] Add a connector registry covering every connector in the supplied Vintage catalog
+- [x] Add secure server-side connector configuration states and approval-gated action dispatch
+- [ ] Add Gmail, WhatsApp, calendar, form, payment, and webhook integration adapters when provider authorization is available
+- [ ] Verify third-party webhook support and signature requirements before enabling inbound provider endpoints
+- [x] Test expanded CRM, automation, permission, and connector-registry flows before the next checkpoint
+- [x] Diagnose and fix the reported uncaught runtime error in the mobile app
+- [x] Add regression coverage and revalidate the repaired runtime flow
+- [x] Define the organization-scoped social account, campaign, post, approval, engagement, and metric domain model
+- [x] Add secure social publishing, queueing, audit, and performance data records with a database migration
+- [x] Add role-aware social campaign, post-draft, calendar, approval, inbox, and analytics APIs
+- [x] Build mobile Social command-center, content calendar, post composer, and approval-queue screens
+- [x] Build mobile engagement inbox and social performance analytics views
+- [x] Link deterministic social workflows to the always-on job worker while keeping external posting approval-gated
+- [x] Add social network connection states and provider-safe publishing boundaries
+- [x] Add deterministic tests and validate the complete Social Media Management segment before checkpointing
+- [x] Add secure media assets, post attachments, reusable content templates, campaign briefs, and approval-reminder records
+- [x] Add secure server-side media upload, attachment delivery, and deletion safeguards for social workspace assets
+- [x] Add mobile media-library selection, asset upload, template application, campaign brief, platform preview, and approval-reminder controls
+- [x] Add provider capability profiles and social account activation records without exposing OAuth credentials to the mobile app
+- [x] Add approval-gated provider dispatch adapters with explicit no-credential and unsupported-operation safeguards
+- [x] Verify official webhook support and signature requirements for each enabled social provider before accepting live provider events
+- [x] Add signed inbound event processing for publish confirmations, comments, direct messages, mentions, and performance metrics
+- [x] Add provider-fed performance ingestion, reporting freshness, and data-source disclosure in social analytics
+- [x] Add deterministic tests for social media assets, provider safety, webhook verification, and reporting ingestion before checkpointing
+- [x] Investigate why the configured scheduled workflow did not run and document the corrective action
+- [x] Investigate the reported Error 101 login failure and restore clear mobile access to the Social Media Management section
+- [x] Assess connector cover/logo presentation and document or extend AI automation readiness boundaries
+- [x] Build the agency-wide AI automation assistant for natural-language workflow design, content drafting, and approval-first action proposals
+- [x] Add text chat, voice capture, server-side transcription, and optional spoken AI replies to the AI Automation Assistant
+- [x] Consolidate and prioritize the previously discussed next-feature roadmap for Vintage Automations CRM
+- [x] Verify the newly scheduled task’s timing, instructions, and expected execution status
+- [x] Correct the scheduled-task timing diagnosis against the user-provided mobile schedule display
+- [x] Recommend the most suitable startup or talent opportunity path for the current Vintage Automations stage
+- [x] Investigate why the scheduled Vintage CRM Updates task is overdue after its 7:00 PM run time
+- [x] Locate the latest checkpointed app version and clarify whether the scheduled roadmap work produced a new build
+- [x] Build the approval-first Text & Voice AI Automation Assistant with natural-language workflow proposals and content drafting
+- [x] Add microphone capture, server-side transcription, editable transcripts, and optional spoken assistant replies
+- [x] Add connector activation setup flows and provider-specific readiness controls without exposing credentials
+- [ ] Extend approved external-action handoff for live Gmail, WhatsApp, calendar, forms, payments, and authorized social providers
+- [x] Add official-style connector visual assets and connection-state presentation for the full registry
+- [x] Add verified non-social webhook readiness for selected CRM, form, payment, and communication providers
+- [x] Build the first Live Data & Intelligence dashboard with data-source freshness, alerts, and agency reporting foundations
+- [x] Investigate and correct the reported schedule-tab display mismatch for the one-time 19 August 4:00 AM WAT Vintage CRM updates task
+- [x] Convert approved AI proposals into supervised saved automation drafts that can be reviewed and enabled
+- [x] Expand Intelligence with configurable client results, leads, sales, campaign performance, alerts, and agency reporting foundations
+- [x] Add readiness plans for priority form, payment, calendar, CRM, and reporting connectors without exposing credentials
+- [x] Rename the mobile app display name to Vintage Automations
+- [x] Upgrade connector catalogue visual treatment with safe visual assets while retaining all 338 connectors
+- [x] Add per-action automation modes: automatic, approval required, or excluded
+- [x] Add an editable AI proposal review flow that saves the chosen per-action policies
+- [x] Add workflow test mode, run inspection, and clearer queue-failure recovery foundations
+- [x] Expand CRM intelligence with lead scoring, next-best actions, and at-risk record signals
+- [x] Build the first client-aware Scouting and Scaling foundations from existing workspace data
+- [x] Redesign the AI assistant into a compact chat-first text and voice experience with a natural composer
+- [x] Remove distracting assistant input states and reduce policy copy to contextual, on-demand guidance
+- [x] Clarify priority connector status states and explain authorization blockers without suggesting that unavailable connectors are broken
+- [x] Remove the unwanted yellow assistant input focus border on phone and web
+- [x] Show connector recommendations as actionable per-connector AI proposal guidance with readiness status
+- [x] Make already-authorized connectors visible to the assistant and eligible for approved workflow handoff
+- [x] Replace remote-only priority connector logos with durable local visual assets and add an explicit fallback
+- [x] Improve the phone connector setup flow so users understand exactly what can be completed in-app and what requires provider authorization
+- [x] Add secure direct OAuth handoff and callback validation for supported connector providers
+- [x] Add phone-friendly provider authorization states, retry guidance, and protected token-storage boundaries
+- [x] Validate provider OAuth flows with deterministic state and callback-security tests
+- [x] Register Google Cloud OAuth credentials for Gmail and Google Calendar direct connection
+- [ ] Register HubSpot OAuth credentials for direct connection
+- [ ] Configure provider redirect URIs and securely save approved OAuth credentials
+- [ ] Verify live Google and HubSpot connection readiness from the phone connector controls
+- [x] Securely configure and validate the current Google OAuth client credentials and callback base
+- [ ] Confirm HubSpot developer-portal access and create the Vintage Automations OAuth app
+- [ ] Configure HubSpot contact read/write scopes and the exact Vintage Automations callback URL
+- [ ] Securely save HubSpot OAuth credentials and verify the non-destructive provider token handshake
+- [x] Prepare a downloadable latest-source archive and manifest, excluding secrets and generated dependencies
+- [x] Inventory every text-based project file and binary asset for the complete AI-readable handoff
+- [x] Generate complete multi-part Markdown code exports with exact paths and redacted secret values
+- [x] Write the architecture, feature, route, integration, environment, current-state, and reconstruction sections
+- [x] Generate and verify a PDF version of the complete AI-readable handoff
+- [x] Verify every eligible text file is included before delivering the handoff set
