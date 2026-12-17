@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* React Native Web can otherwise apply a browser-default yellow focus ring. */
+input:focus,
+textarea:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
